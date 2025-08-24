@@ -1,0 +1,9 @@
+# Archivos específicos de Reaper
+/Backups/
+/Media/peaks/
+*.RPP-UNDO
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
